@@ -1,5 +1,29 @@
 import type { Preview } from '@storybook/svelte';
-import { INITIAL_VIEWPORTS } from 'storybook/viewport';
+
+// Define viewports directly instead of importing
+const INITIAL_VIEWPORTS = {
+	iphone6: {
+		name: 'iPhone 6',
+		styles: {
+			width: '375px',
+			height: '667px',
+		},
+	},
+	ipad: {
+		name: 'iPad',
+		styles: {
+			width: '768px',
+			height: '1024px',
+		},
+	},
+	desktop: {
+		name: 'Desktop',
+		styles: {
+			width: '1920px',
+			height: '1080px',
+		},
+	},
+};
 
 const preview: Preview = {
 	parameters: {
