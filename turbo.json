@@ -6,8 +6,9 @@
     "dev": {
       "cache": true,
       "persistent": true,
-      "dependsOn": [],   // don’t rebuild packages in dev
-      "outputs": []      // dev does not generate outputs
+      "dependsOn": [],
+      "outputs": [],
+      "persistentCache": ["node_modules/.vite/**"]
     },
     "build": {
       "dependsOn": ["^build"],
@@ -34,6 +35,9 @@
       "outputs": []
     },
     "e2e-smoke": {
+      "outputs": []
+    },
+    "e2e-mobile": {
       "outputs": []
     }
   }
